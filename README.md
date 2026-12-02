@@ -2,7 +2,7 @@
 
 This repo provides insight into the debloat of my Samsung TU7000 TV. I use the TV for regular streaming apps, the native Samsung TV live-channels, and for gaming with a PS5. I do not claim that this repo will be a perfect fit for people who use their Samsung TV for anything other than those purposes. However, I do recommend TizenBrew on the Samsung TV as it has provided a clean and fast UI. 
 
-This work was assisted by an excellent OpenAI Cyber model. I claim responsibility for the writing published in this repository. If you have questions, or would like to discuss code review, please email me at: tmccoy678@gmail.com. 
+This work was assisted by an excellent OpenAI Cyber model. I claim responsibility for the writing published in this repository. For questions or code review, use the repository's issues without posting private device or network details; sensitive reports should follow [SECURITY.md](SECURITY.md).
 
 Conclusively, I accept no responsibility if you brick your TV in this process. Some of your agents are crazy, and some of your global.md instructions are bad. 
 
